@@ -27,4 +27,3 @@ done
 # Esto significa:
 # Si la conexión fue exitosa (puerto abierto), entonces imprime: [+ <puerto> - OPEN]
 #
-#
